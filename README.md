@@ -9,15 +9,11 @@ Static site for Waleed Medaa Group, hosted on GitHub Pages (`wmgroup.build`). Th
 - `assets/js/build.js`: the scroll-driven "blueprint → structure → complete" hero. Each chapter image is turned into linework in the browser (Sobel edge detection), so a new image uploaded in the CMS works without any extra files.
 - `assets/js/site.js`: renders all content from `content/site.json`, and runs the language toggle, smooth scrolling (Lenis), scroll animations (GSAP ScrollTrigger), the gallery and the lightbox.
 - `content/site.json`: all editable content.
-- `admin/`: Decap CMS (via DecapBridge). Edit content at `/admin`.
+- `CLAUDE.md`: instructions for editing the site with Claude.
 
 ## Editing content
 
-Use `/admin` → Site Content → Globals. Every text field has English and Arabic versions.
-
-- **Cinematic Intro**: the scroll-to-build hero chapters. Use wide renders of at least 2000px.
-- **Stats, Intro Statement, Film Section, Design → Built**: the sections below the hero.
-- **Projects**, **In Development**, **Gallery** (with optional captions), **Partner** (contact details).
+Ask Claude (claude.ai/code, connected to this repo) for the change you want, e.g. "update the Dubai phone number" or "add this project with these photos". Claude edits `content/site.json`, and the change is live a minute after it's pushed to `main`. See `CLAUDE.md` for details.
 
 ## Running locally
 
